@@ -1,0 +1,2 @@
+method,weak_label_grouped_CV_macro_F1,gold_accuracy,gold_macro_F1
+Logistic regression on BERT embeddings,0.947,0.916,0.911

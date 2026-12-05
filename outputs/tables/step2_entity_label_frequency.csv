@@ -1,0 +1,19 @@
+label,description,n_mentions,n_unique,n_contexts,share_of_contexts_%
+ORG,"Organisations, companies, institutions",13349,5014,5101,68.0
+PERSON,People,10574,4659,4936,65.8
+GPE,"Countries, cities, states",9794,2363,4183,55.8
+CARDINAL,Numbers,6105,760,3224,43.0
+NORP,"Nationalities, religious or political groups",4275,965,2756,36.8
+DATE,Dates,1866,761,1328,17.7
+LOC,"Non-GPE locations (regions, seas, mountains)",1845,423,1252,16.7
+ORDINAL,Ordinals,1533,52,1187,15.8
+PRODUCT,Products,1156,470,978,13.0
+QUANTITY,Measurements,655,418,490,6.5
+WORK_OF_ART,Titles,649,383,594,7.9
+LANGUAGE,Languages,412,15,349,4.7
+FAC,"Buildings, facilities",348,231,333,4.4
+TIME,Times,166,73,150,2.0
+MONEY,Monetary values,140,71,108,1.4
+LAW,Laws,134,72,130,1.7
+EVENT,Events,37,32,37,0.5
+PERCENT,Percentages,1,1,1,0.0

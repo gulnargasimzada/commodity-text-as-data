@@ -1,0 +1,8 @@
+# raw corpus (course material, ~350 MB) is not committed
+data/raw/
+# large intermediate files
+data/processed/*.npy
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store

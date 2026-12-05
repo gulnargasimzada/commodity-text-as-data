@@ -1,0 +1,6 @@
+method,n,accuracy,macro_F1,BENEFIT_recall,BENEFIT_precision
+Logistic regression (seed words masked),95,0.842,0.827,0.765,0.788
+Logistic regression (seed words visible),95,0.821,0.809,0.794,0.73
+Baseline: always GOODS,95,0.642,0.391,0.0,
+Baseline: BERT cluster (C1 = BENEFIT),95,0.863,0.855,0.882,0.769
+Baseline: singular = BENEFIT (original texts only),75,0.747,0.738,0.7,0.677

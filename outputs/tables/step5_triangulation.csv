@@ -1,0 +1,7 @@
+final_label,cluster_name,n,n_documents,place_nearby_pct,plural_pct,share_of_all_%
+BENEFIT,C0 concrete goods,307,94,37.5,82.2,4.1
+BENEFIT,C1 benefit,1848,284,24.4,39.6,24.6
+BENEFIT,C2 economic category,169,69,17.8,70.8,2.3
+GOODS,C0 concrete goods,2352,179,52.4,86.0,31.4
+GOODS,C1 benefit,1163,240,36.3,54.5,15.5
+GOODS,C2 economic category,1659,104,26.5,87.5,22.1

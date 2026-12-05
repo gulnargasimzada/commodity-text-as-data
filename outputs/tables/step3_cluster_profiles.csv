@@ -1,0 +1,4 @@
+cluster,n,n_documents,top_document,top_doc_share_pct,plural_pct,trade_cue_pct,benefit_cue_pct,place_nearby_pct,normalised_pct,share_of_all_%
+0,2659,196,A10821,20.2,85.6,73.1,32.5,50.7,38.1,35.5
+1,3011,343,A09741,5.8,45.0,26.3,45.0,29.0,11.2,40.2
+2,1828,124,A06786,29.4,85.9,89.9,32.4,25.7,9.0,24.4

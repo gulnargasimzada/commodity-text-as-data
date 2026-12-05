@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+GOODS,0.797,0.924,0.856,132.0
+BENEFIT,0.872,0.687,0.768,99.0
+accuracy,0.823,0.823,0.823,0.823
+macro avg,0.835,0.806,0.812,231.0
+weighted avg,0.829,0.823,0.819,231.0
